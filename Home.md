@@ -1,1 +1,1 @@
-Welcome to the EasyFiji user manual
+# Welcome to the EasyFiji user manual
