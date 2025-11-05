@@ -17,7 +17,8 @@ As a plugin, EasyFiji integrates seamlessly with Fiji's native menu commands and
 
 
 ## Quick start
-Click here to check the [![tutorial video](https://i9.ytimg.com/vi/MzzeFybe4ZY/mq2.jpg?sqp=CLCIr8gG&rs=AOn4CLDk5i4_-vsLMheWTdMVP3RyFGxedg)](https://www.youtube.com/watch?v=MzzeFybe4ZY)
+Click here to check the tutorial video.
+[![tutorial video](https://i9.ytimg.com/vi/MzzeFybe4ZY/mq2.jpg?sqp=CLCIr8gG&rs=AOn4CLDk5i4_-vsLMheWTdMVP3RyFGxedg)](https://www.youtube.com/watch?v=MzzeFybe4ZY)
 
 ## Sample images
 If you use the image data and the plugin in your research, please cite the following paper:
