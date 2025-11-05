@@ -1,8 +1,9 @@
 # Welcome to the EasyFiji user manual
+<img src="https://github.com/chenli-git/FijiGui/blob/main/media/Gui_layout.png" width="800">
 **EasyFiji** is a graphical user interface for Fiji that provides access to a curated suite of fluorescence image visualization and processing tools commonly needed by life scientists. This wiki explains the main features of EasyFiji and provides guidances on how to use this plugin efficiently. Using this meue you can learn as follows:
 
-* [Navigate](https://github.com/chenli-git/FijiGui/wiki/1.-Navigating-the-EasyFiji-user-interface)
-* [Custom functions]()
+* [Navigate](https://github.com/chenli-git/FijiGui/wiki/1.-Navigating-the-EasyFiji-user-interface) all the tabs, functions available in EasyFiji.
+* [Custom functions](https://github.com/chenli-git/FijiGui/wiki/2.-Custom-functions) custom algorithms provide better solutions of image processing for life scientists.
 
 ## Download
 
