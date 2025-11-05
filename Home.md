@@ -2,7 +2,6 @@
 
 * [Navigate]
 * [custom-built functions]
-* [Make figures and movies]
 
 ## Download
 
