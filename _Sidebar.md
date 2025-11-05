@@ -1,3 +1,3 @@
 * [[Home]]
-* [[Navigation]]
+* [[Navigating the EasyFiji user interface]]
 * [[Custom functions]]
