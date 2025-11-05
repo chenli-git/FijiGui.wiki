@@ -3,7 +3,9 @@ When you open EasyFiji plugin, the following window appears.
 <p align="center">
     <img src="https://github.com/chenli-git/FijiGui/blob/main/media/displayTab.png" width="300">
 </p>
-Technical details can be found in [paper]().
+
+Technical details can be found in [paper].
+
 ## This is the EasyFiji Display panel, which include:
 ### Channel Color section
 * Color swatch buttons: Applies the selected color lookup table (LUT). 
