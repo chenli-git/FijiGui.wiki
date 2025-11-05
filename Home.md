@@ -23,9 +23,12 @@ Click here to check the tutorial video.
 
 ## Sample images
 If you use the image data and the plugin in your research, please cite the following paper:
-(EasyFiji paper, other paper you think should be put here)
+(EasyFiji paper, other paper you think should be put here).
+
 Example images used in the paper:
-[2D image Dataset](https://github.com/chenli-git/FijiGui/tree/main/media)
+
+* [2D image Dataset](https://github.com/chenli-git/FijiGui/tree/main/media)
+* [3D image Dataset]()
  
 ## Additional Help
 * Refer to the [Readme](https://github.com/chenli-git/FijiGui#readme) file for installation instructions, usage details, and source code links.
