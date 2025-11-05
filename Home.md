@@ -8,7 +8,13 @@
 * [Navigate](https://github.com/chenli-git/FijiGui/wiki/1.-Navigating-the-EasyFiji-user-interface) all the tabs, functions available in EasyFiji.
 * [Custom functions](https://github.com/chenli-git/FijiGui/wiki/2.-Custom-functions) custom algorithms provide better solutions of image processing for life scientists.
 
+As a plugin, EasyFiji integrates seamlessly with Fiji's native menu commands and each buttons provide tolltips and exhibit channel-specific execution. EasyFiji narrows the Fiji accessibilty gap by simplifying and accelerating execution of routine image display and processing workflows.
+
+
 ## Download
+1. Launch Fiji and navigate to Help > Update.. in the menu bar. In the updater window, click Manage Update sites and Search for "EasyFiji" and click "Apply and Close". Restart Fiji to make it effect.
+2. Or Copy the compressed .jar (target/EasyFiji_2-***.jar) file into into Fiji.app/plugins/ and restart Fiji.
+
 
 ## Quick start
 
