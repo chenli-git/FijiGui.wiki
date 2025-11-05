@@ -18,12 +18,13 @@ As a plugin, EasyFiji integrates seamlessly with Fiji's native menu commands and
 
 ## Quick start
 Click here to check the tutorial video
-(i will upload the final video to youtube)
+[!Tutorial Video](https://www.youtube.com/watch?v=MzzeFybe4ZY)
 
 ## Sample images
 If you use the image data and the plugin in your research, please cite the following paper:
 (EasyFiji paper, other paper you think should be put here)
-...
+Example images used in the paper
+
  
 ## Additional Help
 * Refer to the [Readme](https://github.com/chenli-git/FijiGui#readme) file for installation instructions, usage details, and source code links.
