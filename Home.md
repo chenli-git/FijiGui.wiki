@@ -11,7 +11,7 @@
 ## Sample images
 
 ## Additional Help
-* Refer to the [Readme](https://github.com/chenli-git/FijiGui#readme)file for installation instructions, usage details, and source code links.
+* Refer to the [Readme](https://github.com/chenli-git/FijiGui#readme) file for installation instructions, usage details, and source code links.
 * If you encounter issues, have questions, or would like to suggest new features, please open an issue on our GitHub repository.
 
 ## Community Partnerships
