@@ -28,6 +28,7 @@ If you use the image data and the plugin in your research, please cite the follo
 Example images used in the paper:
 
 * [2D image Dataset](https://github.com/chenli-git/FijiGui/tree/main/media)
+Example images used in the paper for FFColoc, FFMerge, FG Merge buttons.
 * [3D image Dataset]()
  
 ## Additional Help
