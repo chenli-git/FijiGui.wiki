@@ -28,5 +28,9 @@ Technical details can be found in [paper].
 * SIP: Sum intensity projection
 * Ortho: Orthogonal slices view
 * Kymo: Kymograph, [see this](https://imagej.net/plugins/kymograph-builder)
+### Miscellaneous Options
+* |--um--|: Displays a scale bar and allows the user to manually set a scale.
+* Dup: Duplicates the active image window.
+* ToClip: Copies the current image display to the system clipboard.
 
 
