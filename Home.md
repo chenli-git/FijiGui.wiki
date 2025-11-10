@@ -19,7 +19,7 @@
 3. Restart Fiji.
 
 ## Quick start
-* [JoVE Tutorial video](https://www.youtube.com/watch?v=MzzeFybe4ZY).
+* [JoVE Tutorial video](https://www.youtube.com/watch?v=MzzeFybe4ZY)
 * Procotol at JoVE.
 
 ## Dependencies
