@@ -1,16 +1,15 @@
-# Welcome to the EasyFiji
+# Welcome to EasyFiji
 <p align="center">
     <img src="https://github.com/chenli-git/FijiGui/blob/main/media/Gui_layout.png" width="600">
 </p>
 
-**EasyFiji** is a graphical user interface for fluorescence image display and processing in Fiji that provides streamlined access to a curated suite of functions frequnely employed by life scientists. This wiki highlights the main features of EasyFiji and provides guidances on how to use this plugin efficiently. Using this meue you can learn as follows:
+**EasyFiji** is a graphical user interface for fluorescence image display and processing in Fiji that streamlines access to a curated suite of functions often employed by life scientists.
 
-As a plugin, EasyFiji integrates seamlessly with Fiji's native menu commands and each buttons provide tolltips and exhibit channel-specific execution. EasyFiji narrows the Fiji accessibilty gap by simplifying and accelerating execution of routine image display and processing workflows.
+## Download options:
 
 
-## Download
-1. Launch Fiji and navigate to Help > Update.. in the menu bar. In the updater window, click Manage Update sites and Search for "EasyFiji" and click "Apply and Close". Restart Fiji to make it effect.
-2. Or Copy the compressed .jar (target/EasyFiji_2-***.jar) file into into Fiji.app/plugins/ and restart Fiji.
+* Launch Fiji and navigate to Help > Update.. in the menu bar. In the updater window, click Manage Update sites and Search for "EasyFiji" and click "Apply and Close". Restart Fiji to make it effect.
+* Or Copy the compressed [.jar](https://github.com/chenli-git/FijiGui/tree/main/target) (target/EasyFiji_2-***.jar) file into into Fiji.app/plugins/ and restart Fiji.
 
 
 ## Quick start
