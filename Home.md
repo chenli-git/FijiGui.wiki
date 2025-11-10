@@ -19,9 +19,8 @@
 3. Restart Fiji.
 
 ## Quick start
-* Tutorial video.
-* Publication at JoVE
-[![tutorial video](https://i9.ytimg.com/vi/MzzeFybe4ZY/mq2.jpg?sqp=CLCIr8gG&rs=AOn4CLDk5i4_-vsLMheWTdMVP3RyFGxedg)](https://www.youtube.com/watch?v=MzzeFybe4ZY)
+* [Jove Tutorial video](https://i9.ytimg.com/vi/MzzeFybe4ZY/mq2.jpg?sqp=CLCIr8gG&rs=AOn4CLDk5i4_-vsLMheWTdMVP3RyFGxedg)](https://www.youtube.com/watch?v=MzzeFybe4ZY).
+* Procotol at JoVE.
 
 ## Dependencies
 EasyFiji is fully compatiable with native Fiji.
