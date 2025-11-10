@@ -4,8 +4,6 @@
 
 **EasyFiji** is a graphical user interface for fluorescence image display and processing in Fiji that provides streamlined access to a curated suite of functions frequnely employed by life scientists. This wiki highlights the main features of EasyFiji and provides guidances on how to use this plugin efficiently. Using this meue you can learn as follows:
 
-* [Navigate](https://github.com/chenli-git/FijiGui/wiki/Navigating-the-EasyFiji-user-interface) all the tabs, functions available in EasyFiji.
-
 As a plugin, EasyFiji integrates seamlessly with Fiji's native menu commands and each buttons provide tolltips and exhibit channel-specific execution. EasyFiji narrows the Fiji accessibilty gap by simplifying and accelerating execution of routine image display and processing workflows.
 
 
