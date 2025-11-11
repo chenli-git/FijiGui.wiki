@@ -8,7 +8,6 @@
 
 ## Download options:
 * Download via Github:
-1. [Click here to download](https://github.com/chenli-git/FijiGui/raw/main/target/EasyFiji_2-1.2.0.jar)
 1. <p>
   <a href="https://github.com/chenli-git/FijiGui/raw/main/target/EasyFiji_2-1.2.0.jar" 
      download 
