@@ -27,7 +27,7 @@ EasyFiji is compatible with ImageJ but requires Bioformats and Kymograph builder
 
 ## Sample images
 
-Example images used in the paper:
+Example images used in the paper[Source image repo](https://github.com/chenli-git/EasyFiji_figures):
 
 * [Fluorescence two-channel displays](https://github.com/chenli-git/FijiGui/tree/main/media)
 Example images used in the paper for FFColoc, FFMerge, FG Merge buttons.
