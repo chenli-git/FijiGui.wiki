@@ -30,11 +30,10 @@ EasyFiji is compatible with ImageJ but requires Bioformats and Kymograph builder
 Example images used in the paper [Source image repo](https://github.com/chenli-git/EasyFiji_figures):
 
 * [Fluorescence two-channel displays](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig2_INPUT.tif)
-Example images used in the paper for FFColoc, FFMerge, FG Merge buttons.
-* [Fluorescence grayscale display]()
+* [Fluorescence grayscale display](https://github.com/chenli-git/EasyFiji_figures/blob/main/Fig4_EM_INPUT.tif, https://github.com/chenli-git/EasyFiji_figures/blob/main/Fig4_DIC_INPUT.tif)
 * [Colocalization display](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig3_INPUT.tif)
-* [Axial bleach correction](https://github.com/chenli-git/EasyFiji_figures/blob/main/Fig5_ORG_INPUT.tif)
-* [Temporal bleach correction](https://github.com/chenli-git/EasyFiji_figures/blob/main/Fig5_TCELLS_INPUT.tif)
+* [Axial bleach correction](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig5_ORG_INPUT.tif)
+* [Temporal bleach correction](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig5_TCELLS_INPUT.tif)
 
 ## Additional Help
 * For 'how to' questions please post to our Image.sc thread.
