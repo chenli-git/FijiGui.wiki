@@ -38,4 +38,4 @@ Example images used in the paper for FFColoc, FFMerge, FG Merge buttons.
 
 ## Additional Help
 * For 'how to' questions please post to our Image.sc thread.
-* For issues or feature requests, please open an issue on our GitHub [repository](https://github.com/chenli-git/FijiGui/issues).
+* For issues or feature requests, please open an issue on [GitHub repository](https://github.com/chenli-git/FijiGui/issues).
