@@ -30,7 +30,8 @@ EasyFiji is compatible with ImageJ but requires Bioformats and Kymograph builder
 Example images used in the paper [Source image repo](https://github.com/chenli-git/EasyFiji_figures):
 
 * [Fluorescence two-channel displays](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig2_INPUT.tif)
-* [Fluorescence grayscale display](https://github.com/chenli-git/EasyFiji_figures/blob/main/Fig4_EM_INPUT.tif, https://github.com/chenli-git/EasyFiji_figures/blob/main/Fig4_DIC_INPUT.tif)
+* [Fluorescence grayscale(DIC) display](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig4_DIC_INPUT.tif)
+* [Fluorescence grayscale(EM) display](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig4_EM_INPUT.tif)
 * [Colocalization display](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig3_INPUT.tif)
 * [Axial bleach correction](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig5_ORG_INPUT.tif)
 * [Temporal bleach correction](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig5_TCELLS_INPUT.tif)
