@@ -32,7 +32,7 @@ Example images used in the paper [Source image repo](https://github.com/chenli-g
 * [Fluorescence two-channel displays](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig2_INPUT.tif)
 Example images used in the paper for FFColoc, FFMerge, FG Merge buttons.
 * [Fluorescence grayscale display]()
-* [Colocalization display]
+* [Colocalization display](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig3_INPUT.tif)
 * [Axial bleach correction]
 * [Temporal bleach correction]
  
