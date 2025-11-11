@@ -8,9 +8,9 @@
 
 ## Download options:
 * Download via Github:
-1. Click here to download.
+1. [Click here to download](https://github.com/chenli-git/FijiGui/raw/main/target/EasyFiji_2-1.2.0.jar)
 2. Copy the jar file into the Fiji /plugins folder
-* Or Copy the compressed [.jar](https://github.com/chenli-git/FijiGui/tree/main/target) (target/EasyFiji_2-***.jar) file into into Fiji.app/plugins/ and restart Fiji.
+* Or Copy the compressed [.jar](https://github.com/chenli-git/FijiGui/raw/main/target) (target/EasyFiji_2-***.jar) file into into Fiji.app/plugins/ and restart Fiji.
 3. Restart Fiji.
 
 * Download via the ImageJ Update Site:
