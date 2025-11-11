@@ -8,24 +8,18 @@
 
 ## Download options:
 * Download via Github:
-1. <p>
-  <a href="https://github.com/chenli-git/FijiGui/raw/main/target/EasyFiji_2-1.2.0.jar" 
-     download 
-     style="background-color:#0366d6;color:white;padding:8px 16px;text-decoration:none;border-radius:6px;font-weight:bold;">
-     ⬇️ Click here to download
-  </a>
-</p>
-2. After downloading, copy the `.jar` file into your **Fiji.app/plugins/** folder. 
-3. Restart Fiji.
+   1. [Click here to download ⬇️](https://github.com/chenli-git/FijiGui/raw/main/target/EasyFiji_2-1.2.0.jar)
+   2. After downloading, copy the `.jar` file into your **Fiji.app/plugins/** folder. 
+   3. Restart Fiji.
 
 * Download via the ImageJ Update Site:
-1. Launch Fiji and navigate to Help > Update.. in the menu bar.
-2. In the updater window, click Manage Update sites and Search for "EasyFiji" and click "Apply and Close". 
-3. Restart Fiji.
+   1. Launch Fiji and navigate to Help > Update.. in the menu bar.
+   2. In the updater window, click Manage Update sites and Search for "EasyFiji" and click "Apply and Close". 
+   3. Restart Fiji.
 
 ## Quick start
-* [JoVE Tutorial video](https://www.youtube.com/watch?v=MzzeFybe4ZY)
-* Procotol at JoVE.
+* [Tutorial video](https://www.youtube.com/watch?v=MzzeFybe4ZY)
+* Procotol paper.
 
 ## Dependencies
 EasyFiji is fully compatiable with native Fiji.
