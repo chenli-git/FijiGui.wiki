@@ -9,11 +9,11 @@
 ## Download options:
 * Download via Github:
 1. [Click here to download](https://github.com/chenli-git/FijiGui/raw/main/target/EasyFiji_2-1.2.0.jar)
-<p>
+1. <p>
   <a href="https://github.com/chenli-git/FijiGui/raw/main/target/EasyFiji_2-1.2.0.jar" 
      download 
      style="background-color:#0366d6;color:white;padding:8px 16px;text-decoration:none;border-radius:6px;font-weight:bold;">
-     ⬇️ Click here to download EasyFiji (.jar)
+     ⬇️ Click here to download
   </a>
 </p>
 2. After downloading, copy the `.jar` file into your **Fiji.app/plugins/** folder. 
