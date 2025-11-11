@@ -33,9 +33,9 @@ Example images used in the paper [Source image repo](https://github.com/chenli-g
 Example images used in the paper for FFColoc, FFMerge, FG Merge buttons.
 * [Fluorescence grayscale display]()
 * [Colocalization display](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig3_INPUT.tif)
-* [Axial bleach correction]
-* [Temporal bleach correction]
- 
+* [Axial bleach correction](https://github.com/chenli-git/EasyFiji_figures/blob/main/Fig5_ORG_INPUT.tif)
+* [Temporal bleach correction](https://github.com/chenli-git/EasyFiji_figures/blob/main/Fig5_TCELLS_INPUT.tif)
+
 ## Additional Help
 * For 'how to' questions please post to our Image.sc thread.
 * For issues or feature requests, please open an issue on our GitHub [repository](https://github.com/chenli-git/FijiGui/issues).
