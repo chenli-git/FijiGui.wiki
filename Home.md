@@ -36,5 +36,5 @@ Example images used in the paper [Source image repo](https://github.com/chenli-g
 * [Temporal bleach correction](https://github.com/chenli-git/EasyFiji_figures/raw/main/Fig5_TCELLS_INPUT.tif)
 
 ## Additional Help
-* For 'how to' questions please post to our Image.sc thread.
+* For 'how to' questions please post to our [Image.sc thread](https://forum.image.sc/t/announcing-easyfiji-a-user-friendly-gui-plugin-for-fiji/117617).
 * For issues or feature requests, please open an issue on [GitHub repository](https://github.com/chenli-git/FijiGui/issues).
